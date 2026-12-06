@@ -1,4 +1,7 @@
 # OpenLCB 40_Input_Output_16 Servo
+
+## Do not use version 4 of the ESP32 board manager it will cause the sketch to fail under Can Bus
+
 8 Native IO 32 MCP23017 IO 16  Servo PCA9685
 
 The sketch is A Can bus Node, it could be used in standalone mode by changing line 18 in the config.h. 
